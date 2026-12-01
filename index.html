@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CRA Conformity – Préparation au Cyber Resilience Act pour objets connectés</title>
+<meta name="description" content="Check-up, kit de documents et suivi mensuel pour préparer votre produit connecté au Cyber Resilience Act (règlement UE 2024/2847). Simple, direct, sans jargon.">
+<meta name="theme-color" content="#050b1a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CRA Conformity">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CRA Conformity">
+<meta property="og:title" content="CRA Conformity – Préparez votre produit au Cyber Resilience Act">
+<meta property="og:description" content="Check-up express, kit conformité et suivi mensuel pour fabricants d’objets connectés, startups IoT et éditeurs d’applications.">
+<meta property="og:url" content="https://cra-conformity.vercel.app">
+<meta property="og:image" content="https://cra-conformity.vercel.app/icon-512.png">
+<meta name="twitter:card" content="summary">
+<script>
+(function(){var L=['fr','en','de','es','it','nl','pt','pl'],r=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}};
+var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+var l=L.indexOf(q)>-1?q:g('cra-lang');if(L.indexOf(l)<0){var n=(navigator.language||'fr').slice(0,2).toLowerCase();l=L.indexOf(n)>-1?n:'fr'}
+var t=g('cra-theme');if(t!=='light'&&t!=='dark')t='dark';r.lang=l;r.setAttribute('data-theme',t);})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050b1a;--bg2:#0a1630;--cy:#22d3ee;--bl:#3b82f6;--warm:#f59e0b;--tx:#e8eefb;--mu:#a3b3cf;--tx2:#cdd8ee;--glass:rgba(12,24,48,.62);--hdr:rgba(5,11,26,.6);--menu:#050b1a;--field:rgba(5,11,26,.65);--hl:rgba(10,28,58,.8);--on:#04101f;--g0:#fff;--line:rgba(120,170,255,.18);--chip:rgba(255,255,255,.04);--fill:#0a1224;--hd:'Sora','Segoe UI',system-ui,sans-serif;--bd:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;color-scheme:dark}
+[data-theme=light]{--bg:#f4f8ff;--bg2:#e6eefb;--cy:#0e7490;--bl:#2563eb;--warm:#b45309;--tx:#0b1630;--mu:#475569;--tx2:#1e293b;--glass:rgba(255,255,255,.8);--hdr:rgba(244,248,255,.82);--menu:#f4f8ff;--field:#fff;--hl:rgba(255,255,255,.95);--on:#fff;--g0:#0b1630;--line:rgba(37,99,235,.2);--chip:rgba(255,255,255,.7);--fill:#ffffff;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--tx);font:400 16px/1.65 var(--bd);overflow-x:hidden;min-height:100vh;transition:background-color .3s,color .3s}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(60% 40% at 15% 0%,rgba(59,130,246,.18),transparent 70%),radial-gradient(50% 35% at 90% 25%,rgba(34,211,238,.10),transparent 70%),linear-gradient(180deg,var(--bg),var(--bg2) 60%,var(--bg))}
+[data-theme=light] body::before{background:radial-gradient(60% 40% at 15% 0%,rgba(59,130,246,.14),transparent 70%),radial-gradient(50% 35% at 90% 25%,rgba(34,211,238,.14),transparent 70%),linear-gradient(180deg,#f4f8ff,#eaf1fd 60%,#f4f8ff)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(120,160,230,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(120,160,230,.06) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:radial-gradient(ellipse at 50% 20%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse at 50% 20%,#000 20%,transparent 75%)}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding:72px 0;position:relative}
+h1,h2,h3{font-family:var(--hd);line-height:1.12;letter-spacing:-.02em}
+.grad{background:linear-gradient(100deg,var(--g0) 0%,var(--cy) 55%,var(--bl) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{display:inline-block;font:600 12px/1 var(--hd);letter-spacing:.16em;text-transform:uppercase;color:var(--cy);margin-bottom:14px}
+h2{font-size:clamp(28px,6vw,44px);font-weight:700;margin-bottom:14px}
+.lead{color:var(--mu);max-width:620px;font-size:17px}
+.head{margin-bottom:40px}
+:focus-visible{outline:2px solid var(--cy);outline-offset:3px;border-radius:6px}
+
+/* Boutons */
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:12px;font:600 15px/1.2 var(--hd);text-align:center;border:1px solid transparent;cursor:pointer;transition:transform .25s,box-shadow .25s;-webkit-tap-highlight-color:transparent}
+.btn:active{transform:scale(.97)}
+.btn-p{color:var(--on);background:linear-gradient(120deg,var(--cy),var(--bl))}
+.btn:disabled{opacity:.6;cursor:wait}
+.btn-p:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(34,211,238,.35)}
+.btn-g{color:var(--tx);background:var(--chip);border-color:var(--line)}
+.btn-g:hover{transform:translateY(-2px);box-shadow:0 0 24px rgba(59,130,246,.3);border-color:var(--cy)}
+.btn-s{padding:10px 16px;font-size:14px}
+
+/* En-tête */
+header{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);background:var(--hdr);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:10px;height:64px}
+.logo{display:flex;align-items:center;gap:9px;min-width:0;white-space:nowrap}
+.logo svg{width:30px;height:30px;flex:none;filter:drop-shadow(0 0 8px rgba(34,211,238,.35))}
+.wm{font:800 17px/1 var(--hd);letter-spacing:-.02em;color:var(--tx)}
+.wm span{font-weight:600;background:linear-gradient(100deg,var(--cy),var(--bl));-webkit-background-clip:text;background-clip:text;color:transparent}
+.links{display:none;gap:26px;font-size:14px;color:var(--mu)}
+.links a{transition:color .2s}.links a:hover{color:var(--cy)}
+.right{display:flex;align-items:center;gap:8px;flex:none}
+.ctl{position:relative;height:40px;min-width:40px;padding:0 10px;border-radius:10px;border:1px solid var(--line);background:var(--chip);color:var(--tx);display:inline-flex;align-items:center;justify-content:center;gap:5px;font:600 13px/1 var(--hd);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.ctl svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ctl:hover{border-color:var(--cy)}
+#tb{padding:0}
+.lang .chev{width:12px;height:12px;opacity:.7}
+.lang select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px;border:0}
+.lang:focus-within{outline:2px solid var(--cy);outline-offset:2px}
+.i-moon{display:none}[data-theme=light] .i-sun{display:none}[data-theme=light] .i-moon{display:block}
+.hcta{display:none}
+@media(min-width:600px){.hcta{display:inline-flex}}
+@media(max-width:430px){.lang>svg:first-child{display:none}.wm{font-size:15px}.logo{gap:7px}.logo svg{width:26px;height:26px}.right{gap:6px}.nav{gap:6px}}
+@media(max-width:360px){.lang .chev{display:none}.wm{font-size:14px}}
+.burger{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--tx);cursor:pointer;display:grid;place-items:center}
+.burger span,.burger span::before,.burger span::after{display:block;width:18px;height:2px;background:currentColor;border-radius:2px;position:relative;transition:transform .3s,opacity .3s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.burger[aria-expanded=true] span{background:transparent}
+.burger[aria-expanded=true] span::before{transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded=true] span::after{transform:translateY(-6px) rotate(-45deg)}
+.menu{position:fixed;left:0;right:0;top:calc(65px + env(safe-area-inset-top,0px));padding:12px 20px 24px;background:var(--menu);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-bottom:1px solid var(--line);transform:translateY(-12px);opacity:0;visibility:hidden;transition:transform .3s,opacity .3s,visibility .3s;z-index:49}
+.menu.open{transform:none;opacity:1;visibility:visible}
+.menu a{display:block;padding:14px 4px;font:500 17px var(--hd);border-bottom:1px solid var(--line)}
+.menu a.btn{margin-top:16px;border:0;display:flex}
+@media(min-width:960px){.links{display:flex}.burger,.menu{display:none}}
+
+/* Héros */
+.hero{padding:140px 0 70px;min-height:100svh;display:flex;align-items:center;overflow:hidden}
+#net{position:absolute;inset:0;width:100%;height:100%;z-index:0;-webkit-mask-image:linear-gradient(180deg,#000 65%,transparent);mask-image:linear-gradient(180deg,#000 65%,transparent)}
+.halo{position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(34,211,238,.22),transparent 65%);top:-120px;right:-160px;z-index:0;pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border-radius:999px;font-size:13px;color:var(--mu);border:1px solid rgba(245,158,11,.4);background:rgba(245,158,11,.08);margin-bottom:22px}
+.badge i{width:8px;height:8px;flex:none;border-radius:50%;background:var(--warm);box-shadow:0 0 10px var(--warm);animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.35}}
+h1{font-size:clamp(32px,8.4vw,76px);font-weight:800;max-width:900px;margin-bottom:22px;overflow-wrap:break-word}
+.hero .lead{font-size:clamp(16px,4vw,20px);margin-bottom:32px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:44px}
+.cta .btn{flex:1 1 200px}
+@media(min-width:600px){.cta .btn{flex:0 0 auto}}
+.cd{display:inline-block;padding:20px;border-radius:18px;max-width:100%}
+.cd p{font-size:13px;color:var(--mu);margin-bottom:12px}
+.cd p b{color:var(--tx);font-weight:600}
+.cdg{display:flex;gap:10px}
+.cdg div{min-width:72px;padding:12px 8px;text-align:center;border-radius:12px;background:rgba(34,211,238,.07);border:1px solid rgba(34,211,238,.22)}
+.cdg strong{display:block;font:700 clamp(28px,8vw,40px)/1 var(--hd);font-variant-numeric:tabular-nums;color:var(--cy)}
+.cdg span{font-size:12px;color:var(--mu);text-transform:uppercase;letter-spacing:.1em}
+
+/* Verre */
+.glass{background:linear-gradient(var(--glass),var(--glass)) padding-box,linear-gradient(135deg,rgba(34,211,238,.55),rgba(59,130,246,.12) 50%,rgba(59,130,246,.45)) border-box;border:1px solid transparent;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+[data-theme=light] .glass{box-shadow:0 10px 30px rgba(37,99,235,.08)}
+.card{position:relative;border-radius:20px;padding:28px;transition:transform .35s,box-shadow .35s}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 50px rgba(34,211,238,.14),0 0 0 1px rgba(34,211,238,.25)}
+
+/* Frise */
+.tl{position:relative;display:grid;gap:28px;padding-left:44px}
+.tl-line{position:absolute;left:15px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.tl-fill{position:absolute;inset:0;background:linear-gradient(180deg,var(--cy),var(--bl));transform-origin:top;transform:scaleY(0);transition:transform 1.6s cubic-bezier(.2,.7,.2,1);box-shadow:0 0 12px var(--cy)}
+.tl.in .tl-fill{transform:scaleY(var(--p,0))}
+.ev{position:relative}
+.dot{position:absolute;left:-39px;top:22px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:2px solid var(--line)}
+.ev.done .dot{border-color:var(--cy);background:var(--cy);box-shadow:0 0 14px var(--cy)}
+.ev.next .dot{border-color:var(--warm);box-shadow:0 0 14px rgba(245,158,11,.6)}
+.ev time{font:600 13px var(--hd);letter-spacing:.08em;color:var(--cy);text-transform:uppercase}
+.ev.next time{color:var(--warm)}
+.ev h3{font-size:20px;margin:6px 0}
+.ev p{color:var(--mu);font-size:15px}
+.tag{display:inline-block;margin-top:10px;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--mu)}
+@media(min-width:860px){
+.tl{grid-template-columns:repeat(3,1fr);padding:44px 0 0;gap:24px}
+.tl-line{left:16.6%;right:16.6%;top:12px;bottom:auto;width:auto;height:2px}
+.tl-fill{transform-origin:left;transform:scaleX(0)}.tl.in .tl-fill{transform:scaleX(var(--p,0))}
+.dot{left:calc(50% - 10px);top:-42px}
+.ev{text-align:center}}
+
+/* Cartes */
+.grid3{display:grid;gap:20px}
+@media(min-width:860px){.grid3{grid-template-columns:repeat(3,1fr)}}
+.ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;margin-bottom:18px;background:rgba(34,211,238,.08);border:1px solid rgba(34,211,238,.25)}
+.ic svg{width:26px;height:26px;stroke:var(--cy);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p{color:var(--mu);font-size:15px}
+
+/* Offres */
+.offers{align-items:stretch}
+.offer{display:flex;flex-direction:column}
+.offer.hl{background:linear-gradient(var(--hl),var(--hl)) padding-box,linear-gradient(135deg,var(--cy),var(--bl)) border-box;box-shadow:0 0 60px rgba(34,211,238,.12)}
+@media(min-width:860px){.offer.hl{transform:translateY(-12px)}.offer.hl:hover{transform:translateY(-18px)}}
+.pill{position:absolute;top:-13px;left:24px;padding:6px 12px;border-radius:999px;font:600 12px var(--hd);color:var(--on);background:linear-gradient(120deg,var(--cy),var(--bl))}
+.price{font:800 44px/1 var(--hd);margin:14px 0 20px}
+.price small{font:500 15px var(--bd);color:var(--mu)}
+.offer ul{list-style:none;display:grid;gap:12px;margin-bottom:28px;flex:1}
+.offer li{position:relative;padding-left:28px;font-size:15px;color:var(--tx2)}
+.offer li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border-radius:50%;background:rgba(34,211,238,.15) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.3 2.3 4.7-4.9' fill='none' stroke='%2306b6d4' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+
+/* Étapes */
+.steps{position:relative;display:grid;gap:28px;padding-left:64px}
+.sline{position:absolute;left:22px;top:22px;bottom:22px;width:2px;background:var(--line);overflow:hidden}
+.sline i{position:absolute;inset:0;background:linear-gradient(180deg,var(--cy),var(--bl));transform-origin:top;transform:scaleY(0);transition:transform 1.8s cubic-bezier(.2,.7,.2,1)}
+.steps.in .sline i{transform:scaleY(1)}
+.step{position:relative}
+.step p{color:var(--mu);font-size:15px;max-width:620px}
+.num{position:absolute;left:-64px;top:0;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:700 18px var(--hd);color:var(--cy);background:var(--bg);border:2px solid var(--cy);box-shadow:0 0 18px rgba(34,211,238,.35)}
+@media(min-width:860px){
+.steps{grid-template-columns:repeat(3,1fr);padding:64px 0 0;gap:24px}
+.sline{left:16.6%;right:16.6%;top:22px;bottom:auto;width:auto;height:2px}
+.sline i{transform-origin:left;transform:scaleX(0)}.steps.in .sline i{transform:scaleX(1)}
+.num{left:calc(50% - 23px);top:-64px}.step{text-align:center}.step p{margin-inline:auto}}
+
+/* FAQ */
+.faq{display:grid;gap:12px;max-width:820px}
+.q{border-radius:16px;overflow:hidden}
+.q button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 22px;background:none;border:0;color:var(--tx);font:600 17px/1.35 var(--hd);text-align:left;cursor:pointer}
+.q button svg{flex:none;width:20px;height:20px;stroke:var(--cy);fill:none;stroke-width:2;stroke-linecap:round;transition:transform .3s}
+.q button[aria-expanded=true] svg{transform:rotate(45deg)}
+.a{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .35s ease,opacity .35s}
+.a>div{overflow:hidden}
+.a p{padding:0 22px 22px;color:var(--mu);font-size:15px}
+.q.open .a{grid-template-rows:1fr;opacity:1}
+
+/* Formulaire */
+.form{max-width:680px;padding:28px;border-radius:22px}
+.f{display:grid;gap:6px;margin-bottom:16px}
+.f label{font-size:14px;font-weight:500;color:var(--tx2)}
+.f input,.f textarea{width:100%;padding:14px;border-radius:12px;border:1px solid var(--line);background:var(--field);color:var(--tx);font:16px var(--bd);transition:border-color .2s,box-shadow .2s}
+.f input::placeholder{color:var(--mu);opacity:.8}
+.f input:focus,.f textarea:focus{outline:0;border-color:var(--cy);box-shadow:0 0 0 3px rgba(34,211,238,.18)}
+.f textarea{min-height:130px;resize:vertical}
+.f input:-webkit-autofill,.f input:-webkit-autofill:focus{-webkit-text-fill-color:var(--tx);caret-color:var(--tx);-webkit-box-shadow:0 0 0 1000px var(--fill) inset;transition:background-color 9999s}
+.hp{position:absolute;left:-9999px}
+.form .btn{width:100%}
+.rgpd{margin-top:14px;font-size:13px;color:var(--mu)}
+.rgpd a{color:var(--cy);text-decoration:underline}
+#st{margin-top:14px;font-size:14px;min-height:20px}
+#st.ok{color:var(--cy)}#st.err{color:var(--warm)}
+
+/* Pied */
+footer{padding:44px 0 calc(36px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);color:var(--mu);font-size:14px}
+.ft{display:grid;gap:14px}
+footer a{color:var(--cy)}footer a:hover{text-decoration:underline}
+.ft strong{color:var(--tx);font-weight:500}
+@media(min-width:760px){.ft{grid-template-columns:1fr auto;align-items:center}}
+
+/* Apparition */
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+*,*::before,*::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
+.js .rv{opacity:1;transform:none}
+.tl .tl-fill{transform:scaleY(var(--p,0))}.steps .sline i{transform:scaleY(1)}
+@media(min-width:860px){.tl .tl-fill{transform:scaleX(var(--p,0))}.steps .sline i{transform:scaleX(1)}}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo" data-ia="aria-label:ui.home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lgA" x1="10" y1="4" x2="54" y2="60" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#3b82f6"/></linearGradient><linearGradient id="lgB" x1="16" y1="11" x2="48" y2="52" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#22d3ee" stop-opacity=".22"/><stop offset="1" stop-color="#3b82f6" stop-opacity=".06"/></linearGradient></defs><path d="M32 4 L54 12 V30 C54 44 45 54 32 60 C19 54 10 44 10 30 V12 Z" fill="#071733" stroke="url(#lgA)" stroke-width="3" stroke-linejoin="round"/><path d="M32 11 L48 17 V30 C48 40.5 41.5 48 32 52.5 C22.5 48 16 40.5 16 30 V17 Z" fill="url(#lgB)" stroke="#22d3ee" stroke-opacity=".35" stroke-width=".8" stroke-linejoin="round"/><path d="M23 32 L29.5 38.5 L42 25" fill="none" stroke="url(#lgA)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="4" r="2.2" fill="#22d3ee"/><circle cx="54" cy="12" r="2.2" fill="#3b82f6"/><circle cx="10" cy="12" r="2.2" fill="#22d3ee"/><circle cx="32" cy="60" r="2" fill="#f59e0b"/></svg>
+      <span class="wm">CRA <span>Conformity</span></span>
+    </a>
+    <nav class="links" data-ia="aria-label:ui.nav">
+      <a href="#echeances" data-i="nav.deadlines">Échéances</a><a href="#pour-qui" data-i="nav.who">Pour qui</a><a href="#offres" data-i="nav.offers">Offres</a><a href="#methode" data-i="nav.method">Méthode</a><a href="#faq" data-i="nav.faq">FAQ</a>
+    </nav>
+    <div class="right">
+      <label class="ctl lang">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>
+        <span id="lc">FR</span>
+        <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        <select id="ls" data-ia="aria-label:ui.lang">
+          <option value="fr">Français</option><option value="en">English</option><option value="de">Deutsch</option><option value="es">Español</option><option value="it">Italiano</option><option value="nl">Nederlands</option><option value="pt">Português</option><option value="pl">Polski</option>
+        </select>
+      </label>
+      <button class="ctl" id="tb" type="button">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+      <a href="#contact" class="btn btn-p btn-s hcta" data-i="nav.checkup">Check-up</a>
+      <button class="burger" id="bg" type="button" aria-expanded="false" aria-controls="mn" data-ia="aria-label:ui.menuOpen"><span></span></button>
+    </div>
+  </div>
+  <div class="menu" id="mn">
+    <a href="#echeances" data-i="nav.deadlines">Échéances</a><a href="#pour-qui" data-i="nav.who">Pour qui</a><a href="#offres" data-i="nav.offers">Offres</a><a href="#methode" data-i="nav.method">Méthode</a><a href="#faq" data-i="nav.faq">FAQ</a>
+    <a href="#contact" class="btn btn-p" data-i="hero.cta1">Demander mon check-up</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="halo" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="badge rv"><i></i><span data-i="hero.badge">Règlement (UE) 2024/2847 · déclarations obligatoires depuis le 11 septembre 2026</span></div>
+    <h1 class="rv" style="--d:.08s" data-i="hero.h1">Préparez votre produit connecté au <span class="grad">Cyber Resilience Act</span></h1>
+    <p class="lead rv" style="--d:.16s" data-i="hero.lead">Check-up, documents prêts à compléter et suivi mensuel pour fabricants d’objets connectés, startups hardware/IoT et éditeurs d’applications. Simple, direct, sans jargon.</p>
+    <div class="cta rv" style="--d:.24s">
+      <a href="#contact" class="btn btn-p" data-i="hero.cta1">Demander mon check-up</a>
+      <a href="#offres" class="btn btn-g" data-i="hero.cta2">Voir les offres</a>
+    </div>
+    <div class="cd glass rv" style="--d:.32s" role="timer" data-ia="aria-label:cd.aria">
+      <p data-i="cd.text">Avant l’application des obligations principales : <b>11 décembre 2027</b></p>
+      <div class="cdg">
+        <div><strong id="cd-d">--</strong><span data-i="cd.d">jours</span></div>
+        <div><strong id="cd-h">--</strong><span data-i="cd.h">heures</span></div>
+        <div><strong id="cd-m">--</strong><span data-i="cd.m">minutes</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="echeances">
+  <div class="wrap">
+    <div class="head rv"><span class="eyebrow" data-i="tl.eyebrow">Calendrier</span><h2 data-i="tl.h2">Les échéances du <span class="grad">CRA</span></h2><p class="lead" data-i="tl.lead"></p></div>
+    <div class="tl" id="tl">
+      <div class="tl-line" aria-hidden="true"><div class="tl-fill"></div></div>
+      <article class="ev glass card rv" data-date="2024-12-10"><span class="dot"></span><time datetime="2024-12-10">10 décembre 2024</time><h3 data-i="tl.1t"></h3><p data-i="tl.1p"></p><span class="tag"></span></article>
+      <article class="ev glass card rv" data-date="2026-09-11" style="--d:.12s"><span class="dot"></span><time datetime="2026-09-11">11 septembre 2026</time><h3 data-i="tl.2t"></h3><p data-i="tl.2p"></p><span class="tag"></span></article>
+      <article class="ev glass card rv" data-date="2027-12-11" style="--d:.24s"><span class="dot"></span><time datetime="2027-12-11">11 décembre 2027</time><h3 data-i="tl.3t"></h3><p data-i="tl.3p"></p><span class="tag"></span></article>
+    </div>
+  </div>
+</section>
+
+<section id="pour-qui">
+  <div class="wrap">
+    <div class="head rv"><span class="eyebrow" data-i="who.eyebrow"></span><h2 data-i="who.h2"></h2><p class="lead" data-i="who.lead"></p></div>
+    <div class="grid3">
+      <article class="card glass rv"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></div><h3 data-i="who.1t"></h3><p data-i="who.1p"></p></article>
+      <article class="card glass rv" style="--d:.1s"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg></div><h3 data-i="who.2t"></h3><p data-i="who.2p"></p></article>
+      <article class="card glass rv" style="--d:.2s"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div><h3 data-i="who.3t"></h3><p data-i="who.3p"></p></article>
+    </div>
+  </div>
+</section>
+
+<section id="offres">
+  <div class="wrap">
+    <div class="head rv"><span class="eyebrow" data-i="off.eyebrow"></span><h2 data-i="off.h2"></h2><p class="lead" data-i="off.lead"></p></div>
+    <div class="grid3 offers">
+      <article class="card glass offer rv"><h3 data-i="off.1t"></h3><div class="price">99 €</div>
+        <ul><li data-i="off.1a"></li><li data-i="off.1b"></li><li data-i="off.1c"></li><li data-i="off.1d"></li><li data-i="off.1e"></li></ul>
+        <a href="#contact" class="btn btn-g" data-i="off.order"></a></article>
+      <article class="card glass offer hl rv" style="--d:.1s"><span class="pill" data-i="off.pill"></span><h3 data-i="off.2t"></h3><div class="price">390 €</div>
+        <ul><li data-i="off.2a"></li><li data-i="off.2b"></li><li data-i="off.2c"></li><li data-i="off.2d"></li><li data-i="off.2e"></li></ul>
+        <a href="#contact" class="btn btn-p" data-i="off.order"></a></article>
+      <article class="card glass offer rv" style="--d:.2s"><h3 data-i="off.3t"></h3><div class="price">149 € <small data-i="off.month"></small></div>
+        <ul><li data-i="off.3a"></li><li data-i="off.3b"></li><li data-i="off.3c"></li><li data-i="off.3d"></li></ul>
+        <a href="#contact" class="btn btn-g" data-i="off.order"></a></article>
+    </div>
+  </div>
+</section>
+
+<section id="methode">
+  <div class="wrap">
+    <div class="head rv"><span class="eyebrow" data-i="met.eyebrow"></span><h2 data-i="met.h2"></h2></div>
+    <div class="steps" id="steps">
+      <div class="sline" aria-hidden="true"><i></i></div>
+      <div class="step rv"><div class="num">1</div><h3 data-i="met.1t"></h3><p data-i="met.1p"></p></div>
+      <div class="step rv" style="--d:.12s"><div class="num">2</div><h3 data-i="met.2t"></h3><p data-i="met.2p"></p></div>
+      <div class="step rv" style="--d:.24s"><div class="num">3</div><h3 data-i="met.3t"></h3><p data-i="met.3p"></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="head rv"><span class="eyebrow" data-i="faq.eyebrow"></span><h2 data-i="faq.h2"></h2></div>
+    <div class="faq">
+      <div class="q glass rv"><button type="button" aria-expanded="false" aria-controls="a1" id="b1"><span data-i="faq.1q"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><div class="a" id="a1" role="region" aria-labelledby="b1"><div><p data-i="faq.1a"></p></div></div></div>
+      <div class="q glass rv" style="--d:.08s"><button type="button" aria-expanded="false" aria-controls="a2" id="b2"><span data-i="faq.2q"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><div class="a" id="a2" role="region" aria-labelledby="b2"><div><p data-i="faq.2a"></p></div></div></div>
+      <div class="q glass rv" style="--d:.16s"><button type="button" aria-expanded="false" aria-controls="a3" id="b3"><span data-i="faq.3q"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><div class="a" id="a3" role="region" aria-labelledby="b3"><div><p data-i="faq.3a"></p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="head rv"><span class="eyebrow" data-i="ct.eyebrow"></span><h2 data-i="ct.h2"></h2><p class="lead" data-i="ct.lead"></p></div>
+    <form class="form glass rv" id="fm" action="https://formspree.io/f/mdegvqdq" method="POST">
+      <div class="f"><label for="nom" data-i="f.name"></label><input id="nom" name="nom" type="text" autocomplete="name" required></div>
+      <div class="f"><label for="email" data-i="f.email"></label><input id="email" name="email" type="email" autocomplete="email" required></div>
+      <div class="f"><label for="produit" data-i="f.product"></label><input id="produit" name="produit" type="text" data-ia="placeholder:f.productPh" required></div>
+      <div class="f"><label for="message" data-i="f.msg"></label><textarea id="message" name="message" required></textarea></div>
+      <input type="hidden" name="langue" id="fl" value="fr">
+      <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn btn-p" type="submit" data-i="f.send"></button>
+      <p class="rgpd" data-i="f.rgpd"></p>
+      <p id="st" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap ft">
+    <p><strong data-i="ft.disc"></strong></p>
+    <p><a href="mentions.html" data-i="ft.legal"></a> · <a href="mentions.html#confidentialite" data-i="ft.privacy"></a> · <a href="cgv.html" data-i="ft.cgv"></a><br><a href="mailto:cra.conformity@gmail.com">cra.conformity@gmail.com</a></p>
+    <p style="grid-column:1/-1;font-size:13px">© 2026 SMART-SERVICES</p>
+  </div>
+</footer>
+
+<script>
+var I18N={
+fr:{
+'meta.title':'CRA Conformity – Préparation au Cyber Resilience Act pour objets connectés',
+'meta.desc':'Check-up, kit de documents et suivi mensuel pour préparer votre produit connecté au Cyber Resilience Act (règlement UE 2024/2847). Simple, direct, sans jargon.',
+'ui.home':'CRA Conformity – accueil','ui.nav':'Navigation principale','ui.menuOpen':'Ouvrir le menu','ui.menuClose':'Fermer le menu','ui.toLight':'Passer en mode clair','ui.toDark':'Passer en mode sombre','ui.lang':'Choisir la langue',
+'nav.deadlines':'Échéances','nav.who':'Pour qui','nav.offers':'Offres','nav.method':'Méthode','nav.faq':'FAQ','nav.checkup':'Check-up',
+'hero.badge':'Règlement (UE) 2024/2847 · déclarations obligatoires depuis le 11 septembre 2026',
+'hero.h1':'Préparez votre produit connecté au <span class="grad">Cyber Resilience Act</span>',
+'hero.lead':'Check-up, documents prêts à compléter et suivi mensuel pour fabricants d’objets connectés, startups hardware/IoT et éditeurs d’applications. Simple, direct, sans jargon.',
+'hero.cta1':'Demander mon check-up','hero.cta2':'Voir les offres',
+'cd.text':'Avant l’application des obligations principales : <b>11 décembre 2027</b>','cd.aria':'Temps restant avant le 11 décembre 2027','cd.d':'jours','cd.h':'heures','cd.m':'minutes',
+'tl.eyebrow':'Calendrier','tl.h2':'Les échéances du <span class="grad">CRA</span>','tl.lead':'Le règlement s’applique par étapes. Les déclarations de vulnérabilités concernent déjà les produits concernés ; le gros des obligations arrive fin 2027.',
+'tl.1t':'Entrée en vigueur','tl.1p':'Le règlement (UE) 2024/2847 entre en vigueur. Le compte à rebours de la période de transition démarre.',
+'tl.2t':'Déclaration des vulnérabilités','tl.2p':'Les fabricants doivent notifier les vulnérabilités activement exploitées et les incidents graves affectant leurs produits.',
+'tl.3t':'Obligations principales','tl.3p':'Exigences essentielles de cybersécurité, évaluation de conformité et documentation applicables aux produits mis sur le marché.',
+'tag.live':'En vigueur','tag.applied':'Applicable','tag.soon':'À venir',
+'who.eyebrow':'Cible','who.h2':'Pour qui ?','who.lead':'Les petites équipes qui fabriquent ou éditent un produit avec une connexion réseau ou de données, et qui veulent vendre en Europe sans mauvaise surprise.',
+'who.1t':'Fabricants d’objets connectés','who.1p':'Capteurs, domotique, wearables, caméras, appareils basés sur ESP32 ou autres cartes : tout produit avec une connexion réseau ou de données.',
+'who.2t':'Startups hardware et IoT','who.2p':'Petites équipes sans juriste ni responsable cybersécurité, qui doivent structurer leur démarche rapidement.',
+'who.3t':'Éditeurs d’applications','who.3p':'Applications mobiles, logiciels et firmwares associés à un appareil ou distribués sur le marché européen.',
+'off.eyebrow':'Offres','off.h2':'Trois façons de <span class="grad">démarrer</span>','off.lead':'Des services d’aide à la préparation, clairs et au prix affiché.','off.order':'Je commande',
+'off.1t':'Check-up express','off.1a':'Votre produit est-il concerné par le CRA ?','off.1b':'Catégorie et niveau d’exigence','off.1c':'Liste de ce qui manque','off.1d':'5 priorités à traiter','off.1e':'Rapport PDF d’une page',
+'off.pill':'Le plus complet','off.2t':'Kit conformité','off.2a':'Politique de gestion des vulnérabilités','off.2b':'Procédure de déclaration d’incident','off.2c':'Modèle de SBOM (liste des composants)','off.2d':'Trame du dossier technique','off.2e':'Guide de classification adapté à votre produit',
+'off.3t':'Suivi mensuel','off.month':'/ mois','off.3a':'Veille sur les évolutions du CRA','off.3b':'Mise à jour de vos documents','off.3c':'Aide en cas d’incident à déclarer','off.3d':'Réponse à vos questions',
+'met.eyebrow':'Méthode','met.h2':'Comment ça marche ?',
+'met.1t':'Vous me contactez','met.1p':'Décrivez votre produit et votre besoin via le formulaire ci-dessous. Je vous réponds rapidement.',
+'met.2t':'J’analyse votre produit','met.2p':'Je prépare le check-up ou les documents du kit, adaptés à votre produit et à votre situation.',
+'met.3t':'Vous recevez vos documents','met.3p':'Des documents clairs, prêts à compléter, et un plan d’action simple à suivre.',
+'faq.eyebrow':'FAQ','faq.h2':'Questions fréquentes',
+'faq.1q':'Suis-je concerné par le CRA ?','faq.1a':'Le CRA vise les produits comportant des éléments numériques, matériels ou logiciels, mis à disposition sur le marché européen et connectés à un appareil ou à un réseau. Certains produits relèvent d’autres règlements sectoriels. Le check-up sert justement à clarifier votre situation pour votre produit précis.',
+'faq.2q':'Quelle différence avec un avis juridique ?','faq.2a':'Mes services sont des aides à la préparation : analyse, documents à compléter et plan d’action. Ils ne constituent ni un avis juridique ni une certification, et ne garantissent pas la conformité de votre produit. Pour une question de droit précise, rapprochez-vous d’un avocat.',
+'faq.3q':'Quels sont les délais de livraison ?','faq.3a':'Le check-up est livré sous 5 jours ouvrés et le kit conformité sous 15 jours ouvrés, à compter du paiement et de la réception des informations nécessaires sur votre produit. Le suivi mensuel démarre dès le paiement du premier mois.',
+'ct.eyebrow':'Contact','ct.h2':'Parlons de votre <span class="grad">produit</span>','ct.lead':'Quelques lignes suffisent pour démarrer.',
+'f.name':'Nom','f.email':'E-mail','f.product':'Produit concerné','f.productPh':'Ex. : capteur Wi-Fi basé sur ESP32','f.msg':'Message','f.send':'Envoyer ma demande',
+'f.rgpd':'Vos données servent uniquement à répondre à votre demande. <a href="mentions.html#confidentialite">En savoir plus</a>',
+'f.sending':'Envoi en cours…','f.ok':'Merci, votre demande est bien envoyée. Je vous réponds rapidement.','f.err':'L’envoi a échoué. Réessayez ou écrivez-moi directement par e-mail.',
+'ft.disc':'Services d’aide à la préparation, ne constituent pas un avis juridique.','ft.legal':'Mentions légales','ft.privacy':'Confidentialité','ft.cgv':'CGV'
+},
+en:{
+'meta.title':'CRA Conformity – Cyber Resilience Act readiness for connected products',
+'meta.desc':'Check-up, document kit and monthly support to get your connected product ready for the Cyber Resilience Act (Regulation (EU) 2024/2847). Simple, direct, jargon-free.',
+'ui.home':'CRA Conformity – home','ui.nav':'Main navigation','ui.menuOpen':'Open menu','ui.menuClose':'Close menu','ui.toLight':'Switch to light mode','ui.toDark':'Switch to dark mode','ui.lang':'Choose language',
+'nav.deadlines':'Deadlines','nav.who':'Who it’s for','nav.offers':'Offers','nav.method':'Method','nav.faq':'FAQ','nav.checkup':'Check-up',
+'hero.badge':'Regulation (EU) 2024/2847 · reporting obligations in force since 11 September 2026',
+'hero.h1':'Get your connected product ready for the <span class="grad">Cyber Resilience Act</span>',
+'hero.lead':'Check-up, ready-to-complete documents and monthly support for connected-device makers, hardware/IoT startups and app publishers. Simple, direct, jargon-free.',
+'hero.cta1':'Request my check-up','hero.cta2':'See the offers',
+'cd.text':'Until the main obligations apply: <b>11 December 2027</b>','cd.aria':'Time left until 11 December 2027','cd.d':'days','cd.h':'hours','cd.m':'minutes',
+'tl.eyebrow':'Timeline','tl.h2':'Key <span class="grad">CRA</span> deadlines','tl.lead':'The regulation applies in stages. Vulnerability reporting already applies to products in scope; most obligations arrive at the end of 2027.',
+'tl.1t':'Entry into force','tl.1p':'Regulation (EU) 2024/2847 enters into force. The countdown to the end of the transition period begins.',
+'tl.2t':'Vulnerability reporting','tl.2p':'Manufacturers must notify actively exploited vulnerabilities and severe incidents affecting their products.',
+'tl.3t':'Main obligations','tl.3p':'Essential cybersecurity requirements, conformity assessment and documentation apply to products placed on the market.',
+'tag.live':'In force','tag.applied':'Applicable','tag.soon':'Upcoming',
+'who.eyebrow':'Audience','who.h2':'Who is it for?','who.lead':'Small teams that build or publish a product with a network or data connection and want to sell in Europe without nasty surprises.',
+'who.1t':'Connected-device makers','who.1p':'Sensors, home automation, wearables, cameras, devices built on ESP32 or other boards: any product with a network or data connection.',
+'who.2t':'Hardware and IoT startups','who.2p':'Small teams with no lawyer or security lead, who need to structure their approach quickly.',
+'who.3t':'App publishers','who.3p':'Mobile apps, software and firmware linked to a device or distributed on the European market.',
+'off.eyebrow':'Offers','off.h2':'Three ways to <span class="grad">get started</span>','off.lead':'Clear readiness services, at the price shown.','off.order':'Order now',
+'off.1t':'Express check-up','off.1a':'Is your product in scope of the CRA?','off.1b':'Category and level of requirements','off.1c':'List of what is missing','off.1d':'5 priorities to tackle','off.1e':'One-page PDF report',
+'off.pill':'Most complete','off.2t':'Compliance kit','off.2a':'Vulnerability handling policy','off.2b':'Incident reporting procedure','off.2c':'SBOM template (list of components)','off.2d':'Technical file outline','off.2e':'Classification guide tailored to your product',
+'off.3t':'Monthly support','off.month':'/ month','off.3a':'Monitoring of CRA developments','off.3b':'Updates to your documents','off.3c':'Help when an incident must be reported','off.3d':'Answers to your questions',
+'met.eyebrow':'Method','met.h2':'How does it work?',
+'met.1t':'You contact me','met.1p':'Describe your product and your needs using the form below. I reply quickly.',
+'met.2t':'I analyse your product','met.2p':'I prepare the check-up or the kit documents, tailored to your product and situation.',
+'met.3t':'You receive your documents','met.3p':'Clear, ready-to-complete documents and a simple action plan to follow.',
+'faq.eyebrow':'FAQ','faq.h2':'Frequently asked questions',
+'faq.1q':'Is my product covered by the CRA?','faq.1a':'The CRA covers products with digital elements, hardware or software, made available on the European market and connected to a device or a network. Some products fall under other sector-specific regulations. The check-up exists precisely to clarify the situation for your specific product.',
+'faq.2q':'How is this different from legal advice?','faq.2a':'My services are readiness aids: analysis, documents to complete and an action plan. They are neither legal advice nor certification, and they do not guarantee that your product complies. For a specific legal question, please consult a lawyer.',
+'faq.3q':'What are the delivery times?','faq.3a':'The check-up is delivered within 5 working days and the compliance kit within 15 working days, from payment and receipt of the necessary information about your product. Monthly support starts as soon as the first month is paid.',
+'ct.eyebrow':'Contact','ct.h2':'Let’s talk about your <span class="grad">product</span>','ct.lead':'A few lines are enough to get started.',
+'f.name':'Name','f.email':'Email','f.product':'Product concerned','f.productPh':'E.g. Wi-Fi sensor based on ESP32','f.msg':'Message','f.send':'Send my request',
+'f.rgpd':'Your data is only used to reply to your request. <a href="mentions.html#confidentialite">Learn more</a>',
+'f.sending':'Sending…','f.ok':'Thank you, your request has been sent. I will reply quickly.','f.err':'Sending failed. Please try again or email me directly.',
+'ft.disc':'Readiness services; they do not constitute legal advice.','ft.legal':'Legal notice','ft.privacy':'Privacy','ft.cgv':'Terms of sale'
+},
+de:{
+'meta.title':'CRA Conformity – Vorbereitung auf den Cyber Resilience Act für vernetzte Produkte',
+'meta.desc':'Check-up, Dokumentenpaket und monatliche Begleitung, um Ihr vernetztes Produkt auf den Cyber Resilience Act (Verordnung (EU) 2024/2847) vorzubereiten. Einfach, direkt, ohne Fachchinesisch.',
+'ui.home':'CRA Conformity – Startseite','ui.nav':'Hauptnavigation','ui.menuOpen':'Menü öffnen','ui.menuClose':'Menü schließen','ui.toLight':'Hellen Modus aktivieren','ui.toDark':'Dunklen Modus aktivieren','ui.lang':'Sprache wählen',
+'nav.deadlines':'Fristen','nav.who':'Für wen','nav.offers':'Angebote','nav.method':'Methode','nav.faq':'FAQ','nav.checkup':'Check-up',
+'hero.badge':'Verordnung (EU) 2024/2847 · Meldepflichten seit dem 11. September 2026',
+'hero.h1':'Bereiten Sie Ihr vernetztes Produkt auf den <span class="grad">Cyber Resilience Act</span> vor',
+'hero.lead':'Check-up, ausfüllfertige Dokumente und monatliche Begleitung für Hersteller vernetzter Geräte, Hardware-/IoT-Startups und App-Anbieter. Einfach, direkt, ohne Fachchinesisch.',
+'hero.cta1':'Check-up anfragen','hero.cta2':'Angebote ansehen',
+'cd.text':'Bis zur Anwendung der Hauptpflichten: <b>11. Dezember 2027</b>','cd.aria':'Verbleibende Zeit bis zum 11. Dezember 2027','cd.d':'Tage','cd.h':'Stunden','cd.m':'Minuten',
+'tl.eyebrow':'Zeitplan','tl.h2':'Die Fristen des <span class="grad">CRA</span>','tl.lead':'Die Verordnung gilt schrittweise. Die Meldung von Schwachstellen betrifft die erfassten Produkte bereits jetzt; der Großteil der Pflichten folgt Ende 2027.',
+'tl.1t':'Inkrafttreten','tl.1p':'Die Verordnung (EU) 2024/2847 tritt in Kraft. Der Countdown der Übergangsfrist beginnt.',
+'tl.2t':'Meldung von Schwachstellen','tl.2p':'Hersteller müssen aktiv ausgenutzte Schwachstellen und schwerwiegende Sicherheitsvorfälle bei ihren Produkten melden.',
+'tl.3t':'Hauptpflichten','tl.3p':'Grundlegende Cybersicherheitsanforderungen, Konformitätsbewertung und Dokumentation gelten für in Verkehr gebrachte Produkte.',
+'tag.live':'In Kraft','tag.applied':'Anwendbar','tag.soon':'Demnächst',
+'who.eyebrow':'Zielgruppe','who.h2':'Für wen?','who.lead':'Kleine Teams, die ein Produkt mit Netzwerk- oder Datenverbindung herstellen oder anbieten und ohne böse Überraschungen in Europa verkaufen wollen.',
+'who.1t':'Hersteller vernetzter Geräte','who.1p':'Sensoren, Smart Home, Wearables, Kameras, Geräte auf Basis von ESP32 oder anderen Boards: jedes Produkt mit Netzwerk- oder Datenverbindung.',
+'who.2t':'Hardware- und IoT-Startups','who.2p':'Kleine Teams ohne Juristen oder Sicherheitsverantwortlichen, die ihr Vorgehen schnell strukturieren müssen.',
+'who.3t':'App-Anbieter','who.3p':'Mobile Apps, Software und Firmware, die zu einem Gerät gehören oder auf dem europäischen Markt vertrieben werden.',
+'off.eyebrow':'Angebote','off.h2':'Drei Wege zum <span class="grad">Start</span>','off.lead':'Klare Leistungen zur Vorbereitung, zum angegebenen Preis.','off.order':'Jetzt bestellen',
+'off.1t':'Express-Check-up','off.1a':'Fällt Ihr Produkt unter den CRA?','off.1b':'Kategorie und Anforderungsniveau','off.1c':'Liste der fehlenden Punkte','off.1d':'5 Prioritäten zur Umsetzung','off.1e':'Einseitiger PDF-Bericht',
+'off.pill':'Am umfassendsten','off.2t':'Konformitäts-Kit','off.2a':'Richtlinie zum Schwachstellenmanagement','off.2b':'Verfahren zur Meldung von Vorfällen','off.2c':'SBOM-Vorlage (Komponentenliste)','off.2d':'Gliederung der technischen Dokumentation','off.2e':'Klassifizierungsleitfaden für Ihr Produkt',
+'off.3t':'Monatliche Begleitung','off.month':'/ Monat','off.3a':'Beobachtung der CRA-Entwicklungen','off.3b':'Aktualisierung Ihrer Dokumente','off.3c':'Hilfe bei meldepflichtigen Vorfällen','off.3d':'Antworten auf Ihre Fragen',
+'met.eyebrow':'Methode','met.h2':'Wie funktioniert es?',
+'met.1t':'Sie kontaktieren mich','met.1p':'Beschreiben Sie Ihr Produkt und Ihren Bedarf über das Formular unten. Ich antworte schnell.',
+'met.2t':'Ich analysiere Ihr Produkt','met.2p':'Ich erstelle den Check-up oder die Dokumente des Kits, zugeschnitten auf Ihr Produkt und Ihre Situation.',
+'met.3t':'Sie erhalten Ihre Dokumente','met.3p':'Klare, ausfüllfertige Dokumente und ein einfacher Aktionsplan.',
+'faq.eyebrow':'FAQ','faq.h2':'Häufige Fragen',
+'faq.1q':'Bin ich vom CRA betroffen?','faq.1a':'Der CRA gilt für Produkte mit digitalen Elementen, Hardware oder Software, die auf dem europäischen Markt bereitgestellt werden und mit einem Gerät oder Netzwerk verbunden sind. Manche Produkte fallen unter andere sektorale Verordnungen. Der Check-up dient genau dazu, Ihre Situation für Ihr konkretes Produkt zu klären.',
+'faq.2q':'Was ist der Unterschied zu einer Rechtsberatung?','faq.2a':'Meine Leistungen sind Hilfen zur Vorbereitung: Analyse, auszufüllende Dokumente und ein Aktionsplan. Sie sind weder Rechtsberatung noch Zertifizierung und garantieren nicht die Konformität Ihres Produkts. Wenden Sie sich bei konkreten Rechtsfragen an einen Anwalt.',
+'faq.3q':'Wie lang sind die Lieferzeiten?','faq.3a':'Der Check-up wird innerhalb von 5 Werktagen geliefert, das Konformitäts-Kit innerhalb von 15 Werktagen, ab Zahlung und Erhalt der nötigen Informationen zu Ihrem Produkt. Die monatliche Begleitung beginnt mit der Zahlung des ersten Monats.',
+'ct.eyebrow':'Kontakt','ct.h2':'Sprechen wir über Ihr <span class="grad">Produkt</span>','ct.lead':'Ein paar Zeilen genügen für den Start.',
+'f.name':'Name','f.email':'E-Mail','f.product':'Betroffenes Produkt','f.productPh':'z. B. WLAN-Sensor auf ESP32-Basis','f.msg':'Nachricht','f.send':'Anfrage senden',
+'f.rgpd':'Ihre Daten werden nur zur Beantwortung Ihrer Anfrage verwendet. <a href="mentions.html#confidentialite">Mehr erfahren</a>',
+'f.sending':'Wird gesendet…','f.ok':'Vielen Dank, Ihre Anfrage wurde gesendet. Ich antworte Ihnen schnell.','f.err':'Das Senden ist fehlgeschlagen. Bitte versuchen Sie es erneut oder schreiben Sie mir direkt per E-Mail.',
+'ft.disc':'Leistungen zur Vorbereitung, keine Rechtsberatung.','ft.legal':'Impressum','ft.privacy':'Datenschutz','ft.cgv':'AGB'
+},
+es:{
+'meta.title':'CRA Conformity – Preparación para el Cyber Resilience Act de productos conectados',
+'meta.desc':'Check-up, kit de documentos y seguimiento mensual para preparar su producto conectado para el Cyber Resilience Act (Reglamento (UE) 2024/2847). Sencillo, directo y sin jerga.',
+'ui.home':'CRA Conformity – inicio','ui.nav':'Navegación principal','ui.menuOpen':'Abrir el menú','ui.menuClose':'Cerrar el menú','ui.toLight':'Cambiar a modo claro','ui.toDark':'Cambiar a modo oscuro','ui.lang':'Elegir idioma',
+'nav.deadlines':'Plazos','nav.who':'Para quién','nav.offers':'Ofertas','nav.method':'Método','nav.faq':'FAQ','nav.checkup':'Check-up',
+'hero.badge':'Reglamento (UE) 2024/2847 · notificaciones obligatorias desde el 11 de septiembre de 2026',
+'hero.h1':'Prepare su producto conectado para el <span class="grad">Cyber Resilience Act</span>',
+'hero.lead':'Check-up, documentos listos para completar y seguimiento mensual para fabricantes de objetos conectados, startups de hardware/IoT y editores de aplicaciones. Sencillo, directo y sin jerga.',
+'hero.cta1':'Solicitar mi check-up','hero.cta2':'Ver las ofertas',
+'cd.text':'Hasta la aplicación de las obligaciones principales: <b>11 de diciembre de 2027</b>','cd.aria':'Tiempo restante hasta el 11 de diciembre de 2027','cd.d':'días','cd.h':'horas','cd.m':'minutos',
+'tl.eyebrow':'Calendario','tl.h2':'Los plazos del <span class="grad">CRA</span>','tl.lead':'El reglamento se aplica por etapas. La notificación de vulnerabilidades ya afecta a los productos incluidos; la mayoría de las obligaciones llega a finales de 2027.',
+'tl.1t':'Entrada en vigor','tl.1p':'El Reglamento (UE) 2024/2847 entra en vigor. Comienza la cuenta atrás del periodo de transición.',
+'tl.2t':'Notificación de vulnerabilidades','tl.2p':'Los fabricantes deben notificar las vulnerabilidades explotadas activamente y los incidentes graves que afecten a sus productos.',
+'tl.3t':'Obligaciones principales','tl.3p':'Requisitos esenciales de ciberseguridad, evaluación de la conformidad y documentación aplicables a los productos introducidos en el mercado.',
+'tag.live':'En vigor','tag.applied':'Aplicable','tag.soon':'Próximamente',
+'who.eyebrow':'Público','who.h2':'¿Para quién?','who.lead':'Equipos pequeños que fabrican o editan un producto con conexión de red o de datos y quieren vender en Europa sin sorpresas.',
+'who.1t':'Fabricantes de objetos conectados','who.1p':'Sensores, domótica, wearables, cámaras, dispositivos basados en ESP32 u otras placas: cualquier producto con conexión de red o de datos.',
+'who.2t':'Startups de hardware e IoT','who.2p':'Equipos pequeños sin jurista ni responsable de ciberseguridad, que deben estructurar su enfoque rápidamente.',
+'who.3t':'Editores de aplicaciones','who.3p':'Aplicaciones móviles, software y firmware asociados a un dispositivo o distribuidos en el mercado europeo.',
+'off.eyebrow':'Ofertas','off.h2':'Tres formas de <span class="grad">empezar</span>','off.lead':'Servicios de ayuda a la preparación, claros y con el precio indicado.','off.order':'Contratar',
+'off.1t':'Check-up exprés','off.1a':'¿Está su producto afectado por el CRA?','off.1b':'Categoría y nivel de exigencia','off.1c':'Lista de lo que falta','off.1d':'5 prioridades a tratar','off.1e':'Informe PDF de una página',
+'off.pill':'El más completo','off.2t':'Kit de conformidad','off.2a':'Política de gestión de vulnerabilidades','off.2b':'Procedimiento de notificación de incidentes','off.2c':'Plantilla de SBOM (lista de componentes)','off.2d':'Esquema del expediente técnico','off.2e':'Guía de clasificación adaptada a su producto',
+'off.3t':'Seguimiento mensual','off.month':'/ mes','off.3a':'Vigilancia de la evolución del CRA','off.3b':'Actualización de sus documentos','off.3c':'Ayuda si hay que notificar un incidente','off.3d':'Respuestas a sus preguntas',
+'met.eyebrow':'Método','met.h2':'¿Cómo funciona?',
+'met.1t':'Usted me contacta','met.1p':'Describa su producto y su necesidad mediante el formulario de abajo. Le respondo rápidamente.',
+'met.2t':'Analizo su producto','met.2p':'Preparo el check-up o los documentos del kit, adaptados a su producto y a su situación.',
+'met.3t':'Recibe sus documentos','met.3p':'Documentos claros, listos para completar, y un plan de acción sencillo de seguir.',
+'faq.eyebrow':'FAQ','faq.h2':'Preguntas frecuentes',
+'faq.1q':'¿Me afecta el CRA?','faq.1a':'El CRA se aplica a los productos con elementos digitales, hardware o software, comercializados en el mercado europeo y conectados a un dispositivo o a una red. Algunos productos se rigen por otros reglamentos sectoriales. El check-up sirve precisamente para aclarar su situación para su producto concreto.',
+'faq.2q':'¿Qué diferencia hay con un asesoramiento jurídico?','faq.2a':'Mis servicios son ayudas a la preparación: análisis, documentos para completar y plan de acción. No constituyen asesoramiento jurídico ni certificación, y no garantizan la conformidad de su producto. Para una cuestión jurídica concreta, consulte a un abogado.',
+'faq.3q':'¿Cuáles son los plazos de entrega?','faq.3a':'El check-up se entrega en 5 días hábiles y el kit de conformidad en 15 días hábiles, a partir del pago y de la recepción de la información necesaria sobre su producto. El seguimiento mensual comienza con el pago del primer mes.',
+'ct.eyebrow':'Contacto','ct.h2':'Hablemos de su <span class="grad">producto</span>','ct.lead':'Unas líneas bastan para empezar.',
+'f.name':'Nombre','f.email':'Correo electrónico','f.product':'Producto en cuestión','f.productPh':'Ej.: sensor Wi-Fi basado en ESP32','f.msg':'Mensaje','f.send':'Enviar mi solicitud',
+'f.rgpd':'Sus datos solo se utilizan para responder a su solicitud. <a href="mentions.html#confidentialite">Más información</a>',
+'f.sending':'Enviando…','f.ok':'Gracias, su solicitud se ha enviado. Le respondo rápidamente.','f.err':'El envío ha fallado. Inténtelo de nuevo o escríbame directamente por correo electrónico.',
+'ft.disc':'Servicios de ayuda a la preparación; no constituyen asesoramiento jurídico.','ft.legal':'Aviso legal','ft.privacy':'Privacidad','ft.cgv':'Condiciones de venta'
+},
+it:{
+'meta.title':'CRA Conformity – Preparazione al Cyber Resilience Act per prodotti connessi',
+'meta.desc':'Check-up, kit di documenti e supporto mensile per preparare il vostro prodotto connesso al Cyber Resilience Act (Regolamento (UE) 2024/2847). Semplice, diretto, senza gergo.',
+'ui.home':'CRA Conformity – home','ui.nav':'Navigazione principale','ui.menuOpen':'Apri il menu','ui.menuClose':'Chiudi il menu','ui.toLight':'Passa alla modalità chiara','ui.toDark':'Passa alla modalità scura','ui.lang':'Scegli la lingua',
+'nav.deadlines':'Scadenze','nav.who':'Per chi','nav.offers':'Offerte','nav.method':'Metodo','nav.faq':'FAQ','nav.checkup':'Check-up',
+'hero.badge':'Regolamento (UE) 2024/2847 · segnalazioni obbligatorie dall’11 settembre 2026',
+'hero.h1':'Preparate il vostro prodotto connesso al <span class="grad">Cyber Resilience Act</span>',
+'hero.lead':'Check-up, documenti pronti da completare e supporto mensile per produttori di oggetti connessi, startup hardware/IoT ed editori di applicazioni. Semplice, diretto, senza gergo.',
+'hero.cta1':'Richiedi il mio check-up','hero.cta2':'Vedi le offerte',
+'cd.text':'Fino all’applicazione degli obblighi principali: <b>11 dicembre 2027</b>','cd.aria':'Tempo rimanente fino all’11 dicembre 2027','cd.d':'giorni','cd.h':'ore','cd.m':'minuti',
+'tl.eyebrow':'Calendario','tl.h2':'Le scadenze del <span class="grad">CRA</span>','tl.lead':'Il regolamento si applica per fasi. Le segnalazioni delle vulnerabilità riguardano già i prodotti interessati; la maggior parte degli obblighi arriva alla fine del 2027.',
+'tl.1t':'Entrata in vigore','tl.1p':'Il Regolamento (UE) 2024/2847 entra in vigore. Inizia il conto alla rovescia del periodo transitorio.',
+'tl.2t':'Segnalazione delle vulnerabilità','tl.2p':'I fabbricanti devono notificare le vulnerabilità attivamente sfruttate e gli incidenti gravi che riguardano i loro prodotti.',
+'tl.3t':'Obblighi principali','tl.3p':'Requisiti essenziali di cibersicurezza, valutazione della conformità e documentazione applicabili ai prodotti immessi sul mercato.',
+'tag.live':'In vigore','tag.applied':'Applicabile','tag.soon':'In arrivo',
+'who.eyebrow':'Destinatari','who.h2':'Per chi?','who.lead':'Piccoli team che producono o pubblicano un prodotto con connessione di rete o di dati e vogliono vendere in Europa senza brutte sorprese.',
+'who.1t':'Produttori di oggetti connessi','who.1p':'Sensori, domotica, wearable, telecamere, dispositivi basati su ESP32 o altre schede: qualsiasi prodotto con connessione di rete o di dati.',
+'who.2t':'Startup hardware e IoT','who.2p':'Piccoli team senza giurista né responsabile della sicurezza informatica, che devono strutturare rapidamente il proprio approccio.',
+'who.3t':'Editori di applicazioni','who.3p':'App mobili, software e firmware associati a un dispositivo o distribuiti sul mercato europeo.',
+'off.eyebrow':'Offerte','off.h2':'Tre modi per <span class="grad">iniziare</span>','off.lead':'Servizi di supporto alla preparazione, chiari e a prezzo indicato.','off.order':'Ordina',
+'off.1t':'Check-up express','off.1a':'Il vostro prodotto rientra nel CRA?','off.1b':'Categoria e livello dei requisiti','off.1c':'Elenco di ciò che manca','off.1d':'5 priorità da affrontare','off.1e':'Report PDF di una pagina',
+'off.pill':'Il più completo','off.2t':'Kit conformità','off.2a':'Politica di gestione delle vulnerabilità','off.2b':'Procedura di segnalazione degli incidenti','off.2c':'Modello di SBOM (elenco dei componenti)','off.2d':'Schema del fascicolo tecnico','off.2e':'Guida alla classificazione adattata al vostro prodotto',
+'off.3t':'Supporto mensile','off.month':'/ mese','off.3a':'Monitoraggio delle novità sul CRA','off.3b':'Aggiornamento dei vostri documenti','off.3c':'Aiuto in caso di incidente da segnalare','off.3d':'Risposte alle vostre domande',
+'met.eyebrow':'Metodo','met.h2':'Come funziona?',
+'met.1t':'Mi contattate','met.1p':'Descrivete il vostro prodotto e la vostra esigenza tramite il modulo qui sotto. Rispondo rapidamente.',
+'met.2t':'Analizzo il vostro prodotto','met.2p':'Preparo il check-up o i documenti del kit, adattati al vostro prodotto e alla vostra situazione.',
+'met.3t':'Ricevete i vostri documenti','met.3p':'Documenti chiari, pronti da completare, e un piano d’azione semplice da seguire.',
+'faq.eyebrow':'FAQ','faq.h2':'Domande frequenti',
+'faq.1q':'Il CRA mi riguarda?','faq.1a':'Il CRA riguarda i prodotti con elementi digitali, hardware o software, messi a disposizione sul mercato europeo e collegati a un dispositivo o a una rete. Alcuni prodotti rientrano in altri regolamenti settoriali. Il check-up serve proprio a chiarire la vostra situazione per il vostro prodotto specifico.',
+'faq.2q':'Che differenza c’è con una consulenza legale?','faq.2a':'I miei servizi sono un supporto alla preparazione: analisi, documenti da completare e piano d’azione. Non costituiscono consulenza legale né certificazione e non garantiscono la conformità del vostro prodotto. Per una questione giuridica specifica, rivolgetevi a un avvocato.',
+'faq.3q':'Quali sono i tempi di consegna?','faq.3a':'Il check-up viene consegnato entro 5 giorni lavorativi e il kit conformità entro 15 giorni lavorativi, a partire dal pagamento e dalla ricezione delle informazioni necessarie sul vostro prodotto. Il supporto mensile inizia con il pagamento del primo mese.',
+'ct.eyebrow':'Contatto','ct.h2':'Parliamo del vostro <span class="grad">prodotto</span>','ct.lead':'Bastano poche righe per iniziare.',
+'f.name':'Nome','f.email':'E-mail','f.product':'Prodotto interessato','f.productPh':'Es.: sensore Wi-Fi basato su ESP32','f.msg':'Messaggio','f.send':'Invia la mia richiesta',
+'f.rgpd':'I vostri dati servono solo a rispondere alla vostra richiesta. <a href="mentions.html#confidentialite">Scopri di più</a>',
+'f.sending':'Invio in corso…','f.ok':'Grazie, la vostra richiesta è stata inviata. Rispondo rapidamente.','f.err':'Invio non riuscito. Riprovate o scrivetemi direttamente via e-mail.',
+'ft.disc':'Servizi di supporto alla preparazione, non costituiscono consulenza legale.','ft.legal':'Note legali','ft.privacy':'Privacy','ft.cgv':'Condizioni di vendita'
+},
+nl:{
+'meta.title':'CRA Conformity – Voorbereiding op de Cyber Resilience Act voor verbonden producten',
+'meta.desc':'Check-up, documentenkit en maandelijkse begeleiding om uw verbonden product voor te bereiden op de Cyber Resilience Act (Verordening (EU) 2024/2847). Eenvoudig, direct, zonder jargon.',
+'ui.home':'CRA Conformity – home','ui.nav':'Hoofdnavigatie','ui.menuOpen':'Menu openen','ui.menuClose':'Menu sluiten','ui.toLight':'Naar lichte modus','ui.toDark':'Naar donkere modus','ui.lang':'Taal kiezen',
+'nav.deadlines':'Termijnen','nav.who':'Voor wie','nav.offers':'Aanbod','nav.method':'Werkwijze','nav.faq':'FAQ','nav.checkup':'Check-up',
+'hero.badge':'Verordening (EU) 2024/2847 · meldplicht sinds 11 september 2026',
+'hero.h1':'Bereid uw verbonden product voor op de <span class="grad">Cyber Resilience Act</span>',
+'hero.lead':'Check-up, kant-en-klare documenten om in te vullen en maandelijkse begeleiding voor fabrikanten van verbonden apparaten, hardware-/IoT-startups en app-ontwikkelaars. Eenvoudig, direct, zonder jargon.',
+'hero.cta1':'Mijn check-up aanvragen','hero.cta2':'Bekijk het aanbod',
+'cd.text':'Tot de belangrijkste verplichtingen gelden: <b>11 december 2027</b>','cd.aria':'Resterende tijd tot 11 december 2027','cd.d':'dagen','cd.h':'uren','cd.m':'minuten',
+'tl.eyebrow':'Tijdlijn','tl.h2':'De termijnen van de <span class="grad">CRA</span>','tl.lead':'De verordening geldt in fasen. De melding van kwetsbaarheden geldt al voor de betrokken producten; het grootste deel van de verplichtingen volgt eind 2027.',
+'tl.1t':'Inwerkingtreding','tl.1p':'Verordening (EU) 2024/2847 treedt in werking. Het aftellen van de overgangsperiode begint.',
+'tl.2t':'Melding van kwetsbaarheden','tl.2p':'Fabrikanten moeten actief misbruikte kwetsbaarheden en ernstige incidenten met hun producten melden.',
+'tl.3t':'Belangrijkste verplichtingen','tl.3p':'Essentiële cyberbeveiligingseisen, conformiteitsbeoordeling en documentatie gelden voor producten die in de handel worden gebracht.',
+'tag.live':'Van kracht','tag.applied':'Van toepassing','tag.soon':'Binnenkort',
+'who.eyebrow':'Doelgroep','who.h2':'Voor wie?','who.lead':'Kleine teams die een product met een netwerk- of dataverbinding maken of uitgeven en zonder nare verrassingen in Europa willen verkopen.',
+'who.1t':'Fabrikanten van verbonden apparaten','who.1p':'Sensoren, domotica, wearables, camera’s, apparaten op basis van ESP32 of andere boards: elk product met een netwerk- of dataverbinding.',
+'who.2t':'Hardware- en IoT-startups','who.2p':'Kleine teams zonder jurist of beveiligingsverantwoordelijke die hun aanpak snel moeten structureren.',
+'who.3t':'App-ontwikkelaars','who.3p':'Mobiele apps, software en firmware die bij een apparaat horen of op de Europese markt worden verspreid.',
+'off.eyebrow':'Aanbod','off.h2':'Drie manieren om te <span class="grad">starten</span>','off.lead':'Duidelijke diensten ter voorbereiding, tegen de vermelde prijs.','off.order':'Bestellen',
+'off.1t':'Express check-up','off.1a':'Valt uw product onder de CRA?','off.1b':'Categorie en eisenniveau','off.1c':'Lijst van wat ontbreekt','off.1d':'5 prioriteiten om aan te pakken','off.1e':'PDF-rapport van één pagina',
+'off.pill':'Meest compleet','off.2t':'Conformiteitskit','off.2a':'Beleid voor kwetsbaarheidsbeheer','off.2b':'Procedure voor het melden van incidenten','off.2c':'SBOM-sjabloon (lijst van componenten)','off.2d':'Opzet van het technisch dossier','off.2e':'Classificatiegids afgestemd op uw product',
+'off.3t':'Maandelijkse begeleiding','off.month':'/ maand','off.3a':'Opvolging van ontwikkelingen rond de CRA','off.3b':'Bijwerken van uw documenten','off.3c':'Hulp bij een te melden incident','off.3d':'Antwoord op uw vragen',
+'met.eyebrow':'Werkwijze','met.h2':'Hoe werkt het?',
+'met.1t':'U neemt contact op','met.1p':'Beschrijf uw product en uw behoefte via het formulier hieronder. Ik antwoord snel.',
+'met.2t':'Ik analyseer uw product','met.2p':'Ik stel de check-up of de documenten van de kit op, afgestemd op uw product en uw situatie.',
+'met.3t':'U ontvangt uw documenten','met.3p':'Duidelijke documenten, klaar om in te vullen, en een eenvoudig actieplan.',
+'faq.eyebrow':'FAQ','faq.h2':'Veelgestelde vragen',
+'faq.1q':'Valt mijn product onder de CRA?','faq.1a':'De CRA geldt voor producten met digitale elementen, hardware of software, die op de Europese markt worden aangeboden en met een apparaat of netwerk zijn verbonden. Sommige producten vallen onder andere sectorale verordeningen. De check-up dient juist om uw situatie voor uw specifieke product te verduidelijken.',
+'faq.2q':'Wat is het verschil met juridisch advies?','faq.2a':'Mijn diensten zijn hulpmiddelen ter voorbereiding: analyse, in te vullen documenten en een actieplan. Ze vormen geen juridisch advies of certificering en garanderen niet dat uw product conform is. Raadpleeg voor een concrete juridische vraag een advocaat.',
+'faq.3q':'Wat zijn de levertijden?','faq.3a':'De check-up wordt binnen 5 werkdagen geleverd en de conformiteitskit binnen 15 werkdagen, vanaf de betaling en de ontvangst van de benodigde informatie over uw product. De maandelijkse begeleiding start zodra de eerste maand is betaald.',
+'ct.eyebrow':'Contact','ct.h2':'Laten we het over uw <span class="grad">product</span> hebben','ct.lead':'Een paar regels volstaan om te beginnen.',
+'f.name':'Naam','f.email':'E-mail','f.product':'Betrokken product','f.productPh':'Bijv.: wifi-sensor op basis van ESP32','f.msg':'Bericht','f.send':'Mijn aanvraag versturen',
+'f.rgpd':'Uw gegevens worden alleen gebruikt om op uw aanvraag te antwoorden. <a href="mentions.html#confidentialite">Meer informatie</a>',
+'f.sending':'Bezig met verzenden…','f.ok':'Bedankt, uw aanvraag is verzonden. Ik antwoord snel.','f.err':'Verzenden mislukt. Probeer het opnieuw of mail mij rechtstreeks.',
+'ft.disc':'Diensten ter voorbereiding, geen juridisch advies.','ft.legal':'Juridische informatie','ft.privacy':'Privacy','ft.cgv':'Verkoopvoorwaarden'
+},
+pt:{
+'meta.title':'CRA Conformity – Preparação para o Cyber Resilience Act para produtos conectados',
+'meta.desc':'Check-up, kit de documentos e acompanhamento mensal para preparar o seu produto conectado para o Cyber Resilience Act (Regulamento (UE) 2024/2847). Simples, direto e sem jargão.',
+'ui.home':'CRA Conformity – início','ui.nav':'Navegação principal','ui.menuOpen':'Abrir o menu','ui.menuClose':'Fechar o menu','ui.toLight':'Mudar para modo claro','ui.toDark':'Mudar para modo escuro','ui.lang':'Escolher idioma',
+'nav.deadlines':'Prazos','nav.who':'Para quem','nav.offers':'Ofertas','nav.method':'Método','nav.faq':'FAQ','nav.checkup':'Check-up',
+'hero.badge':'Regulamento (UE) 2024/2847 · notificações obrigatórias desde 11 de setembro de 2026',
+'hero.h1':'Prepare o seu produto conectado para o <span class="grad">Cyber Resilience Act</span>',
+'hero.lead':'Check-up, documentos prontos a preencher e acompanhamento mensal para fabricantes de objetos conectados, startups de hardware/IoT e editores de aplicações. Simples, direto e sem jargão.',
+'hero.cta1':'Pedir o meu check-up','hero.cta2':'Ver as ofertas',
+'cd.text':'Até à aplicação das obrigações principais: <b>11 de dezembro de 2027</b>','cd.aria':'Tempo restante até 11 de dezembro de 2027','cd.d':'dias','cd.h':'horas','cd.m':'minutos',
+'tl.eyebrow':'Calendário','tl.h2':'Os prazos do <span class="grad">CRA</span>','tl.lead':'O regulamento aplica-se por fases. A notificação de vulnerabilidades já abrange os produtos em causa; a maior parte das obrigações chega no final de 2027.',
+'tl.1t':'Entrada em vigor','tl.1p':'O Regulamento (UE) 2024/2847 entra em vigor. Começa a contagem decrescente do período de transição.',
+'tl.2t':'Notificação de vulnerabilidades','tl.2p':'Os fabricantes devem notificar as vulnerabilidades ativamente exploradas e os incidentes graves que afetem os seus produtos.',
+'tl.3t':'Obrigações principais','tl.3p':'Requisitos essenciais de cibersegurança, avaliação da conformidade e documentação aplicáveis aos produtos colocados no mercado.',
+'tag.live':'Em vigor','tag.applied':'Aplicável','tag.soon':'Em breve',
+'who.eyebrow':'Público','who.h2':'Para quem?','who.lead':'Pequenas equipas que fabricam ou editam um produto com ligação de rede ou de dados e querem vender na Europa sem surpresas.',
+'who.1t':'Fabricantes de objetos conectados','who.1p':'Sensores, domótica, wearables, câmaras, dispositivos baseados em ESP32 ou outras placas: qualquer produto com ligação de rede ou de dados.',
+'who.2t':'Startups de hardware e IoT','who.2p':'Pequenas equipas sem jurista nem responsável de cibersegurança, que precisam de estruturar rapidamente a sua abordagem.',
+'who.3t':'Editores de aplicações','who.3p':'Aplicações móveis, software e firmware associados a um dispositivo ou distribuídos no mercado europeu.',
+'off.eyebrow':'Ofertas','off.h2':'Três formas de <span class="grad">começar</span>','off.lead':'Serviços de apoio à preparação, claros e com preço indicado.','off.order':'Encomendar',
+'off.1t':'Check-up expresso','off.1a':'O seu produto está abrangido pelo CRA?','off.1b':'Categoria e nível de exigência','off.1c':'Lista do que falta','off.1d':'5 prioridades a tratar','off.1e':'Relatório PDF de uma página',
+'off.pill':'O mais completo','off.2t':'Kit de conformidade','off.2a':'Política de gestão de vulnerabilidades','off.2b':'Procedimento de notificação de incidentes','off.2c':'Modelo de SBOM (lista de componentes)','off.2d':'Estrutura do dossiê técnico','off.2e':'Guia de classificação adaptado ao seu produto',
+'off.3t':'Acompanhamento mensal','off.month':'/ mês','off.3a':'Acompanhamento da evolução do CRA','off.3b':'Atualização dos seus documentos','off.3c':'Ajuda em caso de incidente a notificar','off.3d':'Resposta às suas perguntas',
+'met.eyebrow':'Método','met.h2':'Como funciona?',
+'met.1t':'Contacta-me','met.1p':'Descreva o seu produto e a sua necessidade através do formulário abaixo. Respondo rapidamente.',
+'met.2t':'Analiso o seu produto','met.2p':'Preparo o check-up ou os documentos do kit, adaptados ao seu produto e à sua situação.',
+'met.3t':'Recebe os seus documentos','met.3p':'Documentos claros, prontos a preencher, e um plano de ação simples de seguir.',
+'faq.eyebrow':'FAQ','faq.h2':'Perguntas frequentes',
+'faq.1q':'O CRA aplica-se a mim?','faq.1a':'O CRA abrange os produtos com elementos digitais, hardware ou software, disponibilizados no mercado europeu e ligados a um dispositivo ou a uma rede. Alguns produtos estão sujeitos a outros regulamentos setoriais. O check-up serve precisamente para esclarecer a sua situação para o seu produto concreto.',
+'faq.2q':'Qual a diferença em relação a um parecer jurídico?','faq.2a':'Os meus serviços são um apoio à preparação: análise, documentos a preencher e plano de ação. Não constituem parecer jurídico nem certificação e não garantem a conformidade do seu produto. Para uma questão jurídica concreta, consulte um advogado.',
+'faq.3q':'Quais são os prazos de entrega?','faq.3a':'O check-up é entregue em 5 dias úteis e o kit de conformidade em 15 dias úteis, a contar do pagamento e da receção das informações necessárias sobre o seu produto. O acompanhamento mensal começa com o pagamento do primeiro mês.',
+'ct.eyebrow':'Contacto','ct.h2':'Vamos falar do seu <span class="grad">produto</span>','ct.lead':'Bastam algumas linhas para começar.',
+'f.name':'Nome','f.email':'E-mail','f.product':'Produto em causa','f.productPh':'Ex.: sensor Wi-Fi baseado em ESP32','f.msg':'Mensagem','f.send':'Enviar o meu pedido',
+'f.rgpd':'Os seus dados servem apenas para responder ao seu pedido. <a href="mentions.html#confidentialite">Saber mais</a>',
+'f.sending':'A enviar…','f.ok':'Obrigado, o seu pedido foi enviado. Respondo rapidamente.','f.err':'O envio falhou. Tente novamente ou escreva-me diretamente por e-mail.',
+'ft.disc':'Serviços de apoio à preparação; não constituem parecer jurídico.','ft.legal':'Informações legais','ft.privacy':'Privacidade','ft.cgv':'Condições de venda'
+},
+pl:{
+'meta.title':'CRA Conformity – Przygotowanie do Cyber Resilience Act dla produktów połączonych',
+'meta.desc':'Check-up, zestaw dokumentów i miesięczne wsparcie, aby przygotować Twój produkt połączony do Cyber Resilience Act (rozporządzenie (UE) 2024/2847). Prosto, konkretnie, bez żargonu.',
+'ui.home':'CRA Conformity – strona główna','ui.nav':'Nawigacja główna','ui.menuOpen':'Otwórz menu','ui.menuClose':'Zamknij menu','ui.toLight':'Włącz tryb jasny','ui.toDark':'Włącz tryb ciemny','ui.lang':'Wybierz język',
+'nav.deadlines':'Terminy','nav.who':'Dla kogo','nav.offers':'Oferta','nav.method':'Metoda','nav.faq':'FAQ','nav.checkup':'Check-up',
+'hero.badge':'Rozporządzenie (UE) 2024/2847 · obowiązek zgłaszania od 11 września 2026 r.',
+'hero.h1':'Przygotuj swój produkt połączony do <span class="grad">Cyber Resilience Act</span>',
+'hero.lead':'Check-up, gotowe do uzupełnienia dokumenty i miesięczne wsparcie dla producentów urządzeń połączonych, startupów hardware/IoT i wydawców aplikacji. Prosto, konkretnie, bez żargonu.',
+'hero.cta1':'Zamów check-up','hero.cta2':'Zobacz ofertę',
+'cd.text':'Do stosowania głównych obowiązków: <b>11 grudnia 2027 r.</b>','cd.aria':'Czas pozostały do 11 grudnia 2027 r.','cd.d':'dni','cd.h':'godzin','cd.m':'minut',
+'tl.eyebrow':'Harmonogram','tl.h2':'Terminy <span class="grad">CRA</span>','tl.lead':'Rozporządzenie stosuje się etapami. Zgłaszanie podatności dotyczy już objętych nim produktów; większość obowiązków zacznie obowiązywać pod koniec 2027 r.',
+'tl.1t':'Wejście w życie','tl.1p':'Rozporządzenie (UE) 2024/2847 wchodzi w życie. Rozpoczyna się odliczanie okresu przejściowego.',
+'tl.2t':'Zgłaszanie podatności','tl.2p':'Producenci muszą zgłaszać aktywnie wykorzystywane podatności i poważne incydenty dotyczące ich produktów.',
+'tl.3t':'Główne obowiązki','tl.3p':'Zasadnicze wymagania cyberbezpieczeństwa, ocena zgodności i dokumentacja dla produktów wprowadzanych do obrotu.',
+'tag.live':'Obowiązuje','tag.applied':'Stosuje się','tag.soon':'Wkrótce',
+'who.eyebrow':'Odbiorcy','who.h2':'Dla kogo?','who.lead':'Małe zespoły, które produkują lub wydają produkt z połączeniem sieciowym lub transmisją danych i chcą sprzedawać w Europie bez przykrych niespodzianek.',
+'who.1t':'Producenci urządzeń połączonych','who.1p':'Czujniki, inteligentny dom, urządzenia ubieralne, kamery, urządzenia oparte na ESP32 lub innych płytkach: każdy produkt z połączeniem sieciowym lub transmisją danych.',
+'who.2t':'Startupy hardware i IoT','who.2p':'Małe zespoły bez prawnika i osoby odpowiedzialnej za cyberbezpieczeństwo, które muszą szybko uporządkować swoje działania.',
+'who.3t':'Wydawcy aplikacji','who.3p':'Aplikacje mobilne, oprogramowanie i firmware powiązane z urządzeniem lub dystrybuowane na rynku europejskim.',
+'off.eyebrow':'Oferta','off.h2':'Trzy sposoby na <span class="grad">start</span>','off.lead':'Przejrzyste usługi wsparcia w przygotowaniu, w podanej cenie.','off.order':'Zamawiam',
+'off.1t':'Ekspresowy check-up','off.1a':'Czy Twój produkt podlega CRA?','off.1b':'Kategoria i poziom wymagań','off.1c':'Lista braków','off.1d':'5 priorytetów do wdrożenia','off.1e':'Jednostronicowy raport PDF',
+'off.pill':'Najbardziej kompletny','off.2t':'Zestaw zgodności','off.2a':'Polityka zarządzania podatnościami','off.2b':'Procedura zgłaszania incydentów','off.2c':'Szablon SBOM (lista komponentów)','off.2d':'Struktura dokumentacji technicznej','off.2e':'Przewodnik klasyfikacji dopasowany do Twojego produktu',
+'off.3t':'Miesięczne wsparcie','off.month':'/ mies.','off.3a':'Monitorowanie zmian w CRA','off.3b':'Aktualizacja Twoich dokumentów','off.3c':'Pomoc przy incydencie do zgłoszenia','off.3d':'Odpowiedzi na Twoje pytania',
+'met.eyebrow':'Metoda','met.h2':'Jak to działa?',
+'met.1t':'Kontaktujesz się ze mną','met.1p':'Opisz swój produkt i potrzeby w formularzu poniżej. Odpowiem szybko.',
+'met.2t':'Analizuję Twój produkt','met.2p':'Przygotowuję check-up lub dokumenty z zestawu, dopasowane do Twojego produktu i sytuacji.',
+'met.3t':'Otrzymujesz dokumenty','met.3p':'Przejrzyste dokumenty gotowe do uzupełnienia i prosty plan działania.',
+'faq.eyebrow':'FAQ','faq.h2':'Najczęstsze pytania',
+'faq.1q':'Czy CRA mnie dotyczy?','faq.1a':'CRA obejmuje produkty z elementami cyfrowymi, sprzętowe lub programowe, udostępniane na rynku europejskim i połączone z urządzeniem lub siecią. Niektóre produkty podlegają innym przepisom sektorowym. Check-up służy właśnie wyjaśnieniu sytuacji Twojego konkretnego produktu.',
+'faq.2q':'Czym to się różni od porady prawnej?','faq.2a':'Moje usługi to wsparcie w przygotowaniu: analiza, dokumenty do uzupełnienia i plan działania. Nie stanowią porady prawnej ani certyfikacji i nie gwarantują zgodności Twojego produktu. W konkretnej sprawie prawnej skonsultuj się z adwokatem lub radcą prawnym.',
+'faq.3q':'Jakie są terminy realizacji?','faq.3a':'Check-up jest dostarczany w ciągu 5 dni roboczych, a zestaw zgodności w ciągu 15 dni roboczych, licząc od płatności i otrzymania potrzebnych informacji o Twoim produkcie. Miesięczne wsparcie rozpoczyna się po opłaceniu pierwszego miesiąca.',
+'ct.eyebrow':'Kontakt','ct.h2':'Porozmawiajmy o Twoim <span class="grad">produkcie</span>','ct.lead':'Wystarczy kilka zdań, aby zacząć.',
+'f.name':'Imię i nazwisko','f.email':'E-mail','f.product':'Produkt','f.productPh':'Np.: czujnik Wi-Fi oparty na ESP32','f.msg':'Wiadomość','f.send':'Wyślij zapytanie',
+'f.rgpd':'Twoje dane służą wyłącznie do odpowiedzi na Twoje zapytanie. <a href="mentions.html#confidentialite">Dowiedz się więcej</a>',
+'f.sending':'Wysyłanie…','f.ok':'Dziękuję, Twoje zapytanie zostało wysłane. Odpowiem szybko.','f.err':'Wysyłanie nie powiodło się. Spróbuj ponownie lub napisz do mnie bezpośrednio e-mailem.',
+'ft.disc':'Usługi wsparcia w przygotowaniu, nie stanowią porady prawnej.','ft.legal':'Nota prawna','ft.privacy':'Prywatność','ft.cgv':'Regulamin sprzedaży'
+}
+};
+(function(){
+'use strict';
+var D=document,root=D.documentElement,rm=matchMedia('(prefers-reduced-motion: reduce)').matches,lang=root.lang||'fr',dict=I18N.fr;
+root.classList.add('js');
+function t(k){return dict[k]!=null?dict[k]:(I18N.fr[k]!=null?I18N.fr[k]:'')}
+function save(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+
+/* Thème */
+var tb=D.getElementById('tb'),meta=D.querySelector('meta[name="theme-color"]');
+function theme(){var l=root.getAttribute('data-theme')==='light';tb.setAttribute('aria-label',t(l?'ui.toDark':'ui.toLight'));meta.setAttribute('content',l?'#f4f8ff':'#050b1a')}
+tb.addEventListener('click',function(){var n=root.getAttribute('data-theme')==='light'?'dark':'light';root.setAttribute('data-theme',n);save('cra-theme',n);theme()});
+
+/* Langue */
+var tags=[];
+function apply(l){
+  lang=I18N[l]?l:'fr';dict=I18N[lang];root.lang=lang;
+  D.querySelectorAll('[data-i]').forEach(function(el){el.innerHTML=t(el.getAttribute('data-i'))});
+  D.querySelectorAll('[data-ia]').forEach(function(el){el.getAttribute('data-ia').split(';').forEach(function(p){var a=p.split(':');el.setAttribute(a[0],t(a[1]))})});
+  D.title=t('meta.title');D.querySelector('meta[name="description"]').setAttribute('content',t('meta.desc'));
+  var df;try{df=new Intl.DateTimeFormat(lang,{day:'numeric',month:'long',year:'numeric'})}catch(e){}
+  D.querySelectorAll('time[datetime]').forEach(function(el){if(df)el.textContent=df.format(new Date(el.getAttribute('datetime')+'T12:00:00'))});
+  tags.forEach(function(x){x.el.textContent=t(x.k)});
+  D.getElementById('lc').textContent=lang.toUpperCase();D.getElementById('ls').value=lang;D.getElementById('fl').value=lang;
+  var bg=D.getElementById('bg');bg.setAttribute('aria-label',t(bg.getAttribute('aria-expanded')==='true'?'ui.menuClose':'ui.menuOpen'));
+  theme();
+}
+D.getElementById('ls').addEventListener('change',function(e){save('cra-lang',e.target.value);apply(e.target.value)});
+
+/* Frise : étapes passées / à venir */
+(function(){
+  var evs=[].slice.call(D.querySelectorAll('.ev')),now=Date.now(),ds=evs.map(function(e){return new Date(e.dataset.date+'T00:00:00').getTime()}),idx=-1,i;
+  for(i=0;i<ds.length;i++){if(now>=ds[i])idx=i}
+  evs.forEach(function(e,j){
+    var k;if(j<=idx){e.classList.add('done');k=(j===idx&&j===ds.length-1)?'tag.applied':'tag.live'}else{if(j===idx+1)e.classList.add('next');k='tag.soon'}
+    tags.push({el:e.querySelector('.tag'),k:k});
+  });
+  var p=0;if(idx>=ds.length-1)p=1;else if(idx>=0)p=(idx+(now-ds[idx])/(ds[idx+1]-ds[idx]))/(ds.length-1);
+  D.getElementById('tl').style.setProperty('--p',Math.min(1,Math.max(0,p)).toFixed(3));
+})();
+
+apply(lang);
+
+/* Menu mobile */
+var bg=D.getElementById('bg'),mn=D.getElementById('mn');
+function tog(o){bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',t(o?'ui.menuClose':'ui.menuOpen'));mn.classList.toggle('open',o)}
+bg.addEventListener('click',function(){tog(bg.getAttribute('aria-expanded')!=='true')});
+mn.addEventListener('click',function(e){if(e.target.closest('a'))tog(false)});
+
+/* Apparition au scroll */
+var els=D.querySelectorAll('.rv,.tl,.steps');
+if('IntersectionObserver' in window&&!rm){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+  els.forEach(function(el){io.observe(el)});
+}else{els.forEach(function(el){el.classList.add('in')})}
+
+/* Compte à rebours */
+var target=new Date(2027,11,11,0,0,0).getTime(),cd=[D.getElementById('cd-d'),D.getElementById('cd-h'),D.getElementById('cd-m')],last='';
+function tick(){
+  var s=Math.max(0,Math.floor((target-Date.now())/60000)),d=Math.floor(s/1440),h=Math.floor(s%1440/60),m=s%60,k=d+':'+h+':'+m;
+  if(k===last)return;last=k;cd[0].textContent=d;cd[1].textContent=('0'+h).slice(-2);cd[2].textContent=('0'+m).slice(-2);
+}
+tick();setInterval(tick,1000);
+
+/* FAQ */
+D.querySelectorAll('.q button').forEach(function(b){
+  b.addEventListener('click',function(){var q=b.parentNode,o=!q.classList.contains('open');q.classList.toggle('open',o);b.setAttribute('aria-expanded',o)});
+});
+
+/* Formulaire */
+var fm=D.getElementById('fm'),st=D.getElementById('st');
+fm.addEventListener('submit',function(e){
+  e.preventDefault();
+  var btn=fm.querySelector('button[type=submit]');btn.disabled=true;st.className='';st.textContent=t('f.sending');
+  /* Si l'envoi discret échoue (CAPTCHA, formulaire à confirmer, réseau), on bascule sur l'envoi classique : Formspree affiche alors sa propre page. */
+  function classic(){fm.submit()}
+  fetch(fm.action,{method:'POST',body:new FormData(fm),headers:{'Accept':'application/json'}})
+  .then(function(r){return r.json().catch(function(){return {}}).then(function(j){return {ok:r.ok,j:j}})})
+  .then(function(x){
+    if(x.ok&&!x.j.errors){fm.reset();D.getElementById('fl').value=lang;st.className='ok';st.textContent=t('f.ok');btn.disabled=false}
+    else{if(window.console)console.warn('Formspree :',x.j);classic()}
+  })
+  .catch(classic);
+});
+
+/* Réseau de nœuds */
+var cv=D.getElementById('net'),ctx=cv.getContext('2d'),hero=cv.parentNode,W=0,H=0,P=[],mx=0,my=0,sx=0,sy=0,run=true,N=matchMedia('(min-width:860px)').matches?56:38;
+function size(){var dpr=Math.min(devicePixelRatio||1,2);W=hero.clientWidth;H=hero.clientHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}
+function init(){P=[];for(var i=0;i<N;i++)P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.28,vy:(Math.random()-.5)*.28,z:.3+Math.random()*.9,r:1+Math.random()*1.4})}
+function draw(){
+  var lt=root.getAttribute('data-theme')==='light',lc=lt?'14,116,144':'34,211,238',nc=lt?'37,99,235':'120,200,255';
+  ctx.clearRect(0,0,W,H);sx+=(mx-sx)*.06;sy+=(my-sy)*.06;
+  var L=Math.min(150,W*.32),L2=L*L,i,j,a,b,dx,dy,d;
+  for(i=0;i<P.length;i++){a=P[i];if(!rm){a.x+=a.vx;a.y+=a.vy;if(a.x<-20)a.x=W+20;else if(a.x>W+20)a.x=-20;if(a.y<-20)a.y=H+20;else if(a.y>H+20)a.y=-20}a.px=a.x+sx*a.z*22;a.py=a.y+sy*a.z*22}
+  ctx.lineWidth=1;
+  for(i=0;i<P.length;i++){a=P[i];for(j=i+1;j<P.length;j++){b=P[j];dx=a.px-b.px;dy=a.py-b.py;d=dx*dx+dy*dy;
+    if(d<L2){ctx.strokeStyle='rgba('+lc+','+(.22*(1-d/L2)).toFixed(3)+')';ctx.beginPath();ctx.moveTo(a.px,a.py);ctx.lineTo(b.px,b.py);ctx.stroke()}}}
+  for(i=0;i<P.length;i++){a=P[i];ctx.fillStyle=i%9===0?'rgba(245,158,11,.85)':'rgba('+nc+','+(.35+a.z*.4).toFixed(2)+')';ctx.beginPath();ctx.arc(a.px,a.py,a.r,0,6.283);ctx.fill()}
+}
+function loop(){if(run){draw();requestAnimationFrame(loop)}}
+size();init();draw();
+if(!rm){
+  loop();
+  addEventListener('pointermove',function(e){mx=(e.clientX/innerWidth-.5)*2;my=(e.clientY/innerHeight-.5)*2},{passive:true});
+  addEventListener('scroll',function(){my=Math.max(-1,Math.min(1,scrollY/500-.5))},{passive:true});
+  if('IntersectionObserver' in window){new IntersectionObserver(function(es){var v=es[0].isIntersecting;if(v&&!run){run=true;loop()}else if(!v)run=false}).observe(hero)}
+  D.addEventListener('visibilitychange',function(){if(D.hidden)run=false;else if(!run){run=true;loop()}});
+}else{tb.addEventListener('click',draw)}
+var rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){size();init();draw()},200)});
+})();
+</script>
+</body>
+</html>
